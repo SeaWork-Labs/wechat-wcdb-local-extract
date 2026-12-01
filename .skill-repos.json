@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "微信桌面版 4.x（WCDB）本地数据库的离线解密与群/联系人消息提取。当用户要求读取本机微信聊天记录、群消息、联系人、群成员，或 wechat-cli PyPI 包不可用、网络受限无法从 GitHub 拉取源码时使用。覆盖：密钥提取（XOR 解码 + 内嵌 salt 定向 PBKDF2）、选择性解密（message/contact/session 库）、消息提取（zstd 解压、local_type 掩码、real_sender_id 反推）、HTML 报告生成。全程本地处理，数据不出本机。"
+}
